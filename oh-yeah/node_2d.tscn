@@ -1,12 +1,19 @@
 [gd_scene format=3 uid="uid://bkwbok64eg037"]
 
 [ext_resource type="Texture2D" uid="uid://60jjp366ey5o" path="res://MainMenuScroll_Scale.png" id="1_0e48y"]
+[ext_resource type="PackedScene" uid="uid://bwvceoe40eqx3" path="res://Label.tscn" id="1_epypp"]
 [ext_resource type="PackedScene" uid="uid://d2jdj6bsyxxti" path="res://Character_Scene.tscn" id="2_epypp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0hol4"]
 size = Vector2(321, 48)
 
 [node name="Node2D" type="Node2D" unique_id=103497112]
+
+[node name="Label" parent="." unique_id=1603004441 instance=ExtResource("1_epypp")]
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 4.0
+offset_bottom = 4.0
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=546872724]
 position = Vector2(302, 229)
