@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://upiftlqn2uiv"]
+
+[ext_resource type="Script" uid="uid://c2fnek2k6urfe" path="res://RigidBody2d.cs" id="1_h0dic"]
+[ext_resource type="Texture2D" uid="uid://bc0swb6c3rbib" path="res://images/pixil-frame-0.png" id="2_jy6qf"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_h0dic"]
+friction = 0.5
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_82cio"]
+radius = 158.0
+height = 316.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_le5ry"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_jy6qf")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=244520408]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=824409878]
+position = Vector2(-2, -1)
+physics_material_override = SubResource("PhysicsMaterial_h0dic")
+lock_rotation = true
+script = ExtResource("1_h0dic")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=1295309523]
+scale = Vector2(0.23590776, 0.20462267)
+shape = SubResource("CapsuleShape2D_82cio")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="RigidBody2D" unique_id=526300552]
+position = Vector2(-11, 0)
+scale = Vector2(0.23590776, 0.20462267)
+sprite_frames = SubResource("SpriteFrames_le5ry")

@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bkwbok64eg037"]
+
+[ext_resource type="PackedScene" uid="uid://bwvceoe40eqx3" path="res://Scene/Label.tscn" id="1_l42dj"]
+[ext_resource type="Texture2D" uid="uid://60jjp366ey5o" path="res://images/MainMenuScroll_Scale.png" id="2_60wmb"]
+[ext_resource type="PackedScene" uid="uid://d2jdj6bsyxxti" path="res://Scene/Character_Scene.tscn" id="3_irwgg"]
+[ext_resource type="PackedScene" uid="uid://upiftlqn2uiv" path="res://Scene/Enemy.tscn" id="4_xvxua"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0hol4"]
+size = Vector2(321, 48)
+
+[node name="Node2D" type="Node2D" unique_id=103497112]
+
+[node name="Label" parent="." unique_id=1603004441 instance=ExtResource("1_l42dj")]
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 4.0
+offset_bottom = 4.0
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=546872724]
+position = Vector2(302, 229)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1219536084]
+shape = SubResource("RectangleShape2D_0hol4")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=236313964]
+position = Vector2(1.5000129, 12)
+scale = Vector2(1.1166667, 0.84)
+texture = ExtResource("2_60wmb")
+
+[node name="Character_Scene" parent="." unique_id=2125212156 instance=ExtResource("3_irwgg")]
+position = Vector2(192, 115)
+
+[node name="Node2D" parent="." unique_id=244520408 instance=ExtResource("4_xvxua")]
+position = Vector2(372, 141)
