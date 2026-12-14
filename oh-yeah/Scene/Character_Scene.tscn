@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://d2jdj6bsyxxti"]
+
+[ext_resource type="Script" uid="uid://cpblt0r2m80r" path="res://Script_Player.cs" id="1_l8leb"]
+[ext_resource type="Texture2D" uid="uid://djpg1xuw2bdxr" path="res://images/GoblinEnemy_Scale.png" id="2_cxqws"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mlc03"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_cxqws")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q4e2r"]
+radius = 15.6285
+
+[node name="Node2D" type="Node2D" unique_id=2125212156]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=80006334]
+script = ExtResource("1_l8leb")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=1017960937]
+scale = Vector2(0.35365853, 0.31300813)
+sprite_frames = SubResource("SpriteFrames_mlc03")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=262841813]
+position = Vector2(-0.5, 2)
+shape = SubResource("CircleShape2D_q4e2r")
