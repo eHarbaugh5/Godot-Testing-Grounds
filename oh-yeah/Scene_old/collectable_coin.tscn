@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bwybijq06yb6x"]
+
+[ext_resource type="Script" uid="uid://gxhllthjqdul" path="res://Scene_old/Coin_Pickup.cs" id="1_jnc8m"]
+[ext_resource type="Texture2D" uid="uid://ymxymd44tv8o" path="res://CarrotProp_Scale.png" id="1_kwu0t"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jnc8m"]
+size = Vector2(32, 59)
+
+[node name="Collectable_Coin" type="Node2D" unique_id=2141179121]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1897066021]
+script = ExtResource("1_jnc8m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1739656907]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_jnc8m")
+
+[node name="Sprite2D" type="Sprite2D" parent="Area2D" unique_id=1798581600]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_kwu0t")
