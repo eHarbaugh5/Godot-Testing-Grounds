@@ -1,7 +1,21 @@
 [gd_scene format=3 uid="uid://dv4y5g0ooeygp"]
 
+<<<<<<< Updated upstream:oh-yeah/UserInterfaceScenes/Menu/MainMenu.tscn
 [ext_resource type="Theme" uid="uid://mk7ul4mssb2o" path="res://UI/Theme/MainMenu_theme.tres" id="1_huctm"]
 [ext_resource type="Script" uid="uid://hmtdg4tlopqn" path="res://UI/MainMenu.cs" id="2_n1iuq"]
+=======
+[ext_resource type="AudioStream" uid="uid://g7w0skocbnyy" path="res://Audio/Sfx/HoverSound.mp3" id="1_35riq"]
+[ext_resource type="AudioStream" uid="uid://bx0faap4oh3ay" path="res://Audio/Sfx/failed_to_pickup.mp3" id="2_p4pvn"]
+[ext_resource type="AudioStream" uid="uid://caq8c6obpqq33" path="res://Audio/Sfx/ButtonSelect.mp3" id="3_s3ie0"]
+[ext_resource type="Script" uid="uid://hmtdg4tlopqn" path="res://UI/MainMenu.cs" id="4_p4pvn"]
+
+[sub_resource type="Theme" id="Theme_ro0kb"]
+Button/font_sizes/font_size = 32
+Button/sounds/focus_sound = ExtResource("1_35riq")
+Button/sounds/hover_sound = ExtResource("1_35riq")
+Button/sounds/pressed_disabled_sound = ExtResource("2_p4pvn")
+Button/sounds/pressed_sound = ExtResource("3_s3ie0")
+>>>>>>> Stashed changes:oh-yeah/Scenes/Menu/MainMenu.tscn
 
 [node name="MainMenu" type="Control" unique_id=1787357239]
 layout_mode = 3
@@ -64,13 +78,25 @@ grow_vertical = 2
 
 [node name="Label" type="Label" parent="UI/Main" unique_id=339397507]
 layout_mode = 0
-offset_right = 40.0
+offset_right = 164.0
 offset_bottom = 23.0
+text = "a text on it real quick"
 
 [node name="HBoxContainer" type="HBoxContainer" parent="UI/Main" unique_id=456709610]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = 539.0
+offset_top = 329.0
+offset_right = 683.0
+offset_bottom = 386.0
+
+[node name="Button" type="Button" parent="UI/Main/HBoxContainer" unique_id=1225334486]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Settings"
+
+[node name="Button2" type="Button" parent="UI/Main/HBoxContainer" unique_id=1166917443]
+layout_mode = 2
+text = "Quit"
 
 [node name="VBoxContainer" type="VBoxContainer" parent="UI/Main" unique_id=505321842]
 layout_mode = 0
@@ -78,6 +104,7 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="Setting" type="Control" parent="UI" unique_id=1413601546]
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -86,6 +113,7 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="Confirm" type="Control" parent="UI" unique_id=1093002364]
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0

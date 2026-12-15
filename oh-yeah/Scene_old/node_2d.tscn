@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://bkwbok64eg037"]
 
-[ext_resource type="PackedScene" uid="uid://bwvceoe40eqx3" path="res://Scene/Label.tscn" id="1_l42dj"]
+[ext_resource type="PackedScene" uid="uid://bwvceoe40eqx3" path="res://Scene_old/Label.tscn" id="1_l42dj"]
 [ext_resource type="Texture2D" uid="uid://60jjp366ey5o" path="res://images/MainMenuScroll_Scale.png" id="2_60wmb"]
-[ext_resource type="PackedScene" uid="uid://d2jdj6bsyxxti" path="res://Scene/Character_Scene.tscn" id="3_irwgg"]
-[ext_resource type="PackedScene" uid="uid://upiftlqn2uiv" path="res://Scene/Enemy.tscn" id="4_xvxua"]
+[ext_resource type="PackedScene" uid="uid://d2jdj6bsyxxti" path="res://Scene_old/Character_Scene.tscn" id="3_irwgg"]
+[ext_resource type="PackedScene" uid="uid://upiftlqn2uiv" path="res://Scene_old/Enemy.tscn" id="4_xvxua"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0hol4"]
 size = Vector2(321, 48)

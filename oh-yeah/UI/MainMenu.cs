@@ -1,7 +1,7 @@
 using Godot;
 using System;
 
-public partial class MainMenu : MyMenu, ISettingsMenu
+public partial class MainMenu : MyMenu
 {
 	// Called when the node enters the scene tree for the first time.
 	public override void _Ready()
@@ -12,4 +12,22 @@ public partial class MainMenu : MyMenu, ISettingsMenu
 	public override void _Process(double delta)
 	{
 	}
+
+
+
+	public override void SetupButtons()
+	{
+
+	}
+    
+    //Confirmation yes/no
+    public override void ConfirmationYes()
+	{
+
+	}
+    public override void ConfirmationNo()
+	{
+
+	}
+
 }
