@@ -3,7 +3,7 @@ using System;
 
 public partial class Script_Player : CharacterBody2D
 {
-	public const float Speed = 300.0f;
+	[Export] public float Speed = 300.0f;
 	public const float JumpVelocity = -400.0f;
 
 	public override void _PhysicsProcess(double delta)
@@ -42,7 +42,8 @@ public partial class Script_Player : CharacterBody2D
 
 	public void On_Coin_Pickup()
 	{
-		speed = speed * 2;
+		GD.Print("You got the coin");
+		Speed = Speed * 2;
 	}
 
 }

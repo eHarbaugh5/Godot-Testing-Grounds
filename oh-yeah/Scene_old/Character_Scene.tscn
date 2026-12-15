@@ -19,7 +19,7 @@ radius = 15.6285
 
 [node name="Node2D" type="Node2D" unique_id=2125212156]
 
-[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=80006334]
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=80006334 groups=["Player"]]
 script = ExtResource("1_l8leb")
 metadata/_edit_group_ = true
 
@@ -28,5 +28,11 @@ scale = Vector2(0.35365853, 0.31300813)
 sprite_frames = SubResource("SpriteFrames_mlc03")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=262841813]
+position = Vector2(-0.5, 2)
+shape = SubResource("CircleShape2D_q4e2r")
+
+[node name="Area2D" type="Area2D" parent="CharacterBody2D" unique_id=135721845 groups=["Player"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D/Area2D" unique_id=1510637200]
 position = Vector2(-0.5, 2)
 shape = SubResource("CircleShape2D_q4e2r")
