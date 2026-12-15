@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://bwybijq06yb6x" path="res://Scene_old/collectable_coin.tscn" id="5_dnacs"]
 [ext_resource type="PackedScene" uid="uid://bf4ekidadbq5i" path="res://Scene_old/boss_enemy.tscn" id="6_eycm4"]
 [ext_resource type="PackedScene" uid="uid://8l2wwkaxirnq" path="res://Scene_old/portal.tscn" id="7_cli6u"]
+[ext_resource type="PackedScene" uid="uid://be5iuaabuev4x" path="res://Scene_old/out_of_bounds.tscn" id="8_thej7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0hol4"]
 size = Vector2(321, 48)
@@ -52,8 +53,12 @@ position = Vector2(1.5000129, 12)
 scale = Vector2(1.1166667, 0.84)
 texture = ExtResource("2_dnacs")
 
-[node name="BossEnemy" parent="." unique_id=1353957564 instance=ExtResource("6_eycm4")]
-position = Vector2(840, 129)
-
 [node name="Portal" parent="." unique_id=1203142989 instance=ExtResource("7_cli6u")]
 position = Vector2(957, 102)
+
+[node name="outOfBounds" parent="." unique_id=1485478409 instance=ExtResource("8_thej7")]
+position = Vector2(579, 651)
+scale = Vector2(6.1010547, 1.3191925)
+
+[node name="BossEnemy" parent="." unique_id=1353957564 instance=ExtResource("6_eycm4")]
+position = Vector2(823, 148)

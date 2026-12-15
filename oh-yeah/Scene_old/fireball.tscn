@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://ctvttxbdb4hhc"]
+
+[ext_resource type="Script" uid="uid://cmclojjfvr1nc" path="res://Fireball.cs" id="1_320q5"]
+[ext_resource type="Texture2D" uid="uid://xr87bdqkmyra" path="res://images/MainMenuFire.png" id="2_gtxil"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_thej7"]
+radius = 8.0
+
+[node name="Fireball" type="Node2D" unique_id=415178024]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1961642275]
+script = ExtResource("1_320q5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1070958519]
+shape = SubResource("CircleShape2D_thej7")
+
+[node name="Sprite2D" type="Sprite2D" parent="Area2D" unique_id=535874849]
+position = Vector2(-6, 3)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_gtxil")

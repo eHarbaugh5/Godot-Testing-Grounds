@@ -42,7 +42,6 @@ public partial class Script_Player : CharacterBody2D
 
 	public void On_Coin_Pickup()
 	{
-		GD.Print("You got the coin");
 		Speed = Speed * 2;
 	}
 
@@ -50,6 +49,13 @@ public partial class Script_Player : CharacterBody2D
 	{
 
 		GlobalPosition = new Vector2(192, 115);
+
+	}
+
+	public void Player_Dies()
+	{
+
+		GetTree().CallDeferred(SceneTree.MethodName.ChangeSceneToFile, "res://Scene_old/game_scene.tscn");
 
 	}
 

@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://bf4ekidadbq5i"]
 
-[ext_resource type="Script" uid="uid://c2fnek2k6urfe" path="res://RigidBody2d.cs" id="1_eo8d4"]
+[ext_resource type="Script" uid="uid://ccj4rh4qu4nco" path="res://Scene_old/Jack_Script.cs" id="1_txnhf"]
 [ext_resource type="Texture2D" uid="uid://w0171g3naon3" path="res://images/GreenWig.png" id="2_eo8d4"]
+[ext_resource type="PackedScene" uid="uid://ctvttxbdb4hhc" path="res://Scene_old/fireball.tscn" id="2_qpmn6"]
 [ext_resource type="Texture2D" uid="uid://bc0swb6c3rbib" path="res://images/pixil-frame-0.png" id="2_txnhf"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_qpmn6"]
@@ -28,7 +29,8 @@ animations = [{
 position = Vector2(-2, -1)
 physics_material_override = SubResource("PhysicsMaterial_qpmn6")
 lock_rotation = true
-script = ExtResource("1_eo8d4")
+script = ExtResource("1_txnhf")
+Fireball = ExtResource("2_qpmn6")
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=484964563]
@@ -36,12 +38,12 @@ scale = Vector2(0.23590776, 0.20462267)
 shape = SubResource("CapsuleShape2D_oq87l")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="RigidBody2D" unique_id=790050064]
-position = Vector2(-11, 0)
-scale = Vector2(0.23590776, 0.20462267)
+position = Vector2(8.12365, 1.3423004)
+scale = Vector2(-0.236, 0.205)
 sprite_frames = SubResource("SpriteFrames_h7jhh")
 
 [node name="GreenWig" type="Sprite2D" parent="RigidBody2D" unique_id=259624067]
-position = Vector2(-6.847191, 1.2301743)
-rotation = -0.4660029
-scale = Vector2(0.03130363, 0.032751508)
+position = Vector2(-2.8763523, 3.3423007)
+rotation = 0.5127449
+scale = Vector2(-0.031, 0.033)
 texture = ExtResource("2_eo8d4")

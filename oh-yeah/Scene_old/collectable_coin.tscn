@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://ymxymd44tv8o" path="res://CarrotProp_Scale.png" id="1_kwu0t"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jnc8m"]
-size = Vector2(32, 59)
+size = Vector2(32, 60)
 
 [node name="Collectable_Coin" type="Node2D" unique_id=2141179121]
 
@@ -12,7 +12,7 @@ size = Vector2(32, 59)
 script = ExtResource("1_jnc8m")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1739656907]
-position = Vector2(0, -0.5)
+position = Vector2(0, -1)
 shape = SubResource("RectangleShape2D_jnc8m")
 
 [node name="Sprite2D" type="Sprite2D" parent="Area2D" unique_id=1798581600]

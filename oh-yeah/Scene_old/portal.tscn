@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://dj378y2x5bc5q" path="res://images/Portal.png" id="2_jytcd"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_kg7lq"]
-radius = 52.0
+radius = 51.0
 height = 162.0
 
 [node name="Portal" type="Node2D" unique_id=1203142989]
