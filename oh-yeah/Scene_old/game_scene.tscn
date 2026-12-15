@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://c3wm4wi5shmni"]
+
+[ext_resource type="PackedScene" uid="uid://bwvceoe40eqx3" path="res://Label.tscn" id="1_vsw34"]
+[ext_resource type="Texture2D" uid="uid://60jjp366ey5o" path="res://images/MainMenuScroll_Scale.png" id="2_dnacs"]
+[ext_resource type="PackedScene" uid="uid://d2jdj6bsyxxti" path="res://Character_Scene.tscn" id="3_eycm4"]
+[ext_resource type="PackedScene" uid="uid://upiftlqn2uiv" path="res://Scene_old/Enemy.tscn" id="4_cli6u"]
+[ext_resource type="PackedScene" uid="uid://bwybijq06yb6x" path="res://Scene_old/collectable_coin.tscn" id="5_dnacs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0hol4"]
+size = Vector2(321, 48)
+
+[node name="Game_Scene" type="Node2D" unique_id=103497112]
+
+[node name="Label" parent="." unique_id=1603004441 instance=ExtResource("1_vsw34")]
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 4.0
+offset_bottom = 4.0
+
+[node name="Platform_Scroll_1" type="StaticBody2D" parent="." unique_id=546872724]
+position = Vector2(302, 229)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform_Scroll_1" unique_id=1219536084]
+shape = SubResource("RectangleShape2D_0hol4")
+
+[node name="Sprite2D" type="Sprite2D" parent="Platform_Scroll_1" unique_id=236313964]
+position = Vector2(1.5000129, 12)
+scale = Vector2(1.1166667, 0.84)
+texture = ExtResource("2_dnacs")
+
+[node name="Character_Scene" parent="." unique_id=2125212156 instance=ExtResource("3_eycm4")]
+position = Vector2(192, 115)
+
+[node name="Enemy" parent="." unique_id=244520408 instance=ExtResource("4_cli6u")]
+position = Vector2(387, 130)
+
+[node name="Collectable_Coin" parent="." unique_id=2141179121 instance=ExtResource("5_dnacs")]
+position = Vector2(279, 98)

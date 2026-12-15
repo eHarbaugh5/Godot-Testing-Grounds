@@ -17,7 +17,17 @@ public partial class KevinMainMenu : MyMenu, ISettingsMenu
 	[Export] public HSlider MasterVolume { get; set; }
 	[Export] public HSlider MusicVolume { get; set; }
 	[Export] public HSlider SFXVolume { get; set; }
-
+	[Export] public Button SettingsBackButton { get; set; }
+	[Export] public Control SettingsGroup { get; set; }
+	
+	public Godot.Collections.Dictionary SettingsData { get => new Godot.Collections.Dictionary
+	{
+		{"Master" , 1.0 },
+		{"Music",0.8},
+		{"SFX",1.0},
+		{"Fullscreen",true},
+		{"VSync",true}
+	}; set; }
 
 	public enum MenuPage
 	{
@@ -60,5 +70,20 @@ public partial class KevinMainMenu : MyMenu, ISettingsMenu
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
 	public override void _Process(double delta)
 	{
+	}
+
+	public override void SetupButtons()
+	{
+		throw new NotImplementedException();
+	}
+
+	public override void ConfirmationNo()
+	{
+		throw new NotImplementedException();
+	}
+
+	public override void ConfirmationYes()
+	{
+		
 	}
 }

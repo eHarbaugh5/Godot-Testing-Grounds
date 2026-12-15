@@ -37,4 +37,12 @@ public partial class Script_Player : CharacterBody2D
 		Velocity = velocity;
 		MoveAndSlide();
 	}
+
+
+
+	public void On_Coin_Pickup()
+	{
+		speed = speed * 2;
+	}
+
 }
