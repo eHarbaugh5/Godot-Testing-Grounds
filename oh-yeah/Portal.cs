@@ -1,0 +1,33 @@
+using Godot;
+using System;
+
+public partial class Portal : Area2D
+{
+	// Called when the node enters the scene tree for the first time.
+	public override void _Ready()
+	{
+		BodyEntered += OnBodyEntered;
+	}
+
+	// Called every frame. 'delta' is the elapsed time since the previous frame.
+	public override void _Process(double delta)
+	{
+	}
+
+
+	private void OnBodyEntered(Node2D body)
+	{
+		GD.Print("You Found the Portal");
+
+
+		if (body.IsInGroup("Player"))
+		{
+			GD.Print("PLAYER Teleporting");
+
+			//  call player collect
+			body.Call("On_Portal_Enter");
+		}
+
+	}
+
+}

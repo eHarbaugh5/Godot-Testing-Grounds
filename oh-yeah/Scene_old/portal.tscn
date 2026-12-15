@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://8l2wwkaxirnq"]
+
+[ext_resource type="Script" uid="uid://d3upy4l36udci" path="res://Portal.cs" id="1_v2wdr"]
+[ext_resource type="Texture2D" uid="uid://dj378y2x5bc5q" path="res://images/Portal.png" id="2_jytcd"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_kg7lq"]
+radius = 52.0
+height = 162.0
+
+[node name="Portal" type="Node2D" unique_id=1203142989]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1711412956]
+script = ExtResource("1_v2wdr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2077695155]
+shape = SubResource("CapsuleShape2D_kg7lq")
+
+[node name="Sprite2D" type="Sprite2D" parent="Area2D" unique_id=583178395]
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("2_jytcd")

@@ -5,6 +5,8 @@
 [ext_resource type="PackedScene" uid="uid://d2jdj6bsyxxti" path="res://Character_Scene.tscn" id="3_eycm4"]
 [ext_resource type="PackedScene" uid="uid://upiftlqn2uiv" path="res://Scene_old/Enemy.tscn" id="4_cli6u"]
 [ext_resource type="PackedScene" uid="uid://bwybijq06yb6x" path="res://Scene_old/collectable_coin.tscn" id="5_dnacs"]
+[ext_resource type="PackedScene" uid="uid://bf4ekidadbq5i" path="res://Scene_old/boss_enemy.tscn" id="6_eycm4"]
+[ext_resource type="PackedScene" uid="uid://8l2wwkaxirnq" path="res://Scene_old/portal.tscn" id="7_cli6u"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0hol4"]
 size = Vector2(321, 48)
@@ -37,3 +39,21 @@ position = Vector2(387, 130)
 
 [node name="Collectable_Coin" parent="." unique_id=2141179121 instance=ExtResource("5_dnacs")]
 position = Vector2(279, 98)
+
+[node name="Platform_Scroll_2" type="StaticBody2D" parent="." unique_id=62770094]
+position = Vector2(841, 215)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform_Scroll_2" unique_id=656990184]
+shape = SubResource("RectangleShape2D_0hol4")
+
+[node name="Sprite2D" type="Sprite2D" parent="Platform_Scroll_2" unique_id=321439372]
+position = Vector2(1.5000129, 12)
+scale = Vector2(1.1166667, 0.84)
+texture = ExtResource("2_dnacs")
+
+[node name="BossEnemy" parent="." unique_id=1353957564 instance=ExtResource("6_eycm4")]
+position = Vector2(840, 129)
+
+[node name="Portal" parent="." unique_id=1203142989 instance=ExtResource("7_cli6u")]
+position = Vector2(957, 102)

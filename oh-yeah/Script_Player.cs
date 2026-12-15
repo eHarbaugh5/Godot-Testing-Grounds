@@ -46,4 +46,11 @@ public partial class Script_Player : CharacterBody2D
 		Speed = Speed * 2;
 	}
 
+	public void On_Portal_Enter()
+	{
+
+		GlobalPosition = new Vector2(192, 115);
+
+	}
+
 }
