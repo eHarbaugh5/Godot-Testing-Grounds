@@ -1,0 +1,11 @@
+[gd_resource type="Theme" format=3 uid="uid://mk7ul4mssb2o"]
+
+[ext_resource type="AudioStream" uid="uid://g7w0skocbnyy" path="res://Audio/Sfx/HoverSound.mp3" id="1_ualn1"]
+[ext_resource type="AudioStream" uid="uid://bx0faap4oh3ay" path="res://Audio/Sfx/failed_to_pickup.mp3" id="2_v7xf3"]
+[ext_resource type="AudioStream" uid="uid://caq8c6obpqq33" path="res://Audio/Sfx/ButtonSelect.mp3" id="3_dlv4s"]
+
+[resource]
+Button/sounds/focus_sound = ExtResource("1_ualn1")
+Button/sounds/hover_sound = ExtResource("1_ualn1")
+Button/sounds/pressed_disabled_sound = ExtResource("2_v7xf3")
+Button/sounds/pressed_sound = ExtResource("3_dlv4s")

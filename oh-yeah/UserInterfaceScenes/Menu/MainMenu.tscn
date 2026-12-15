@@ -1,15 +1,7 @@
 [gd_scene format=3 uid="uid://dv4y5g0ooeygp"]
 
-[ext_resource type="AudioStream" uid="uid://g7w0skocbnyy" path="res://Audio/Sfx/HoverSound.mp3" id="1_35riq"]
-[ext_resource type="AudioStream" uid="uid://bx0faap4oh3ay" path="res://Audio/Sfx/failed_to_pickup.mp3" id="2_p4pvn"]
-[ext_resource type="AudioStream" uid="uid://caq8c6obpqq33" path="res://Audio/Sfx/ButtonSelect.mp3" id="3_s3ie0"]
-[ext_resource type="Script" uid="uid://hmtdg4tlopqn" path="res://UI/MainMenu.cs" id="4_p4pvn"]
-
-[sub_resource type="Theme" id="Theme_ro0kb"]
-Button/sounds/focus_sound = ExtResource("1_35riq")
-Button/sounds/hover_sound = ExtResource("1_35riq")
-Button/sounds/pressed_disabled_sound = ExtResource("2_p4pvn")
-Button/sounds/pressed_sound = ExtResource("3_s3ie0")
+[ext_resource type="Theme" uid="uid://mk7ul4mssb2o" path="res://UI/Theme/MainMenu_theme.tres" id="1_huctm"]
+[ext_resource type="Script" uid="uid://hmtdg4tlopqn" path="res://UI/MainMenu.cs" id="2_n1iuq"]
 
 [node name="MainMenu" type="Control" unique_id=1787357239]
 layout_mode = 3
@@ -18,8 +10,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = SubResource("Theme_ro0kb")
-script = ExtResource("4_p4pvn")
+theme = ExtResource("1_huctm")
+script = ExtResource("2_n1iuq")
 
 [node name="Control" type="Control" parent="." unique_id=1631141852]
 layout_mode = 1

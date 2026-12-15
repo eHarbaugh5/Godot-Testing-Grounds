@@ -1,0 +1,217 @@
+[gd_scene format=3 uid="uid://407yu0dt3lff"]
+
+[ext_resource type="Theme" uid="uid://mk7ul4mssb2o" path="res://UI/Theme/MainMenu_theme.tres" id="1_wqsq0"]
+[ext_resource type="Texture2D" uid="uid://60jjp366ey5o" path="res://MainMenuScroll_Scale.png" id="1_yvclq"]
+
+[node name="KevinMenu" type="Control" unique_id=742828657]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_wqsq0")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1470802510]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_yvclq")
+
+[node name="Lighting" type="ColorRect" parent="." unique_id=1566295937]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.7987195, 0.69988865, 0.9316443, 0.05490196)
+
+[node name="Dim" type="ColorRect" parent="." unique_id=2043781155]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.10822462, 0.10822461, 0.10822461, 0)
+
+[node name="Control" type="Control" parent="." unique_id=240528388]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainGroup" type="Control" parent="Control" unique_id=1501844112]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Ttitle" type="Label" parent="Control/MainGroup" unique_id=1392116519]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 23.0
+grow_horizontal = 2
+text = "Welcome to Godot First Yeah!"
+
+[node name="Buttons" type="VBoxContainer" parent="Control/MainGroup" unique_id=1774925634]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="StartGame" type="Button" parent="Control/MainGroup/Buttons" unique_id=466539765]
+layout_mode = 2
+
+[node name="Settings" type="Button" parent="Control/MainGroup/Buttons" unique_id=1898794523]
+layout_mode = 2
+
+[node name="Quit" type="Button" parent="Control/MainGroup/Buttons" unique_id=1103278204]
+layout_mode = 2
+
+[node name="SettingsGrouo" type="Control" parent="Control" unique_id=259385281]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Control/SettingsGrouo" unique_id=43399326]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -31.0
+offset_right = 31.0
+offset_bottom = 23.0
+grow_horizontal = 2
+text = "Settings"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/SettingsGrouo" unique_id=2136689947]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -28.0
+offset_right = 20.0
+offset_bottom = 28.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control/SettingsGrouo/VBoxContainer" unique_id=92995332]
+custom_minimum_size = Vector2(135, 0)
+layout_mode = 2
+
+[node name="name" type="VBoxContainer" parent="Control/SettingsGrouo/VBoxContainer/HBoxContainer" unique_id=71231148]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Control/SettingsGrouo/VBoxContainer/HBoxContainer/name" unique_id=526219478]
+layout_mode = 2
+text = "Master"
+
+[node name="Label2" type="Label" parent="Control/SettingsGrouo/VBoxContainer/HBoxContainer/name" unique_id=305262209]
+layout_mode = 2
+text = "Music"
+
+[node name="Label3" type="Label" parent="Control/SettingsGrouo/VBoxContainer/HBoxContainer/name" unique_id=952927963]
+layout_mode = 2
+text = "SFX"
+
+[node name="sliders" type="VBoxContainer" parent="Control/SettingsGrouo/VBoxContainer/HBoxContainer" unique_id=1447530157]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+offset_transform_enabled = true
+theme_override_constants/separation = 10
+
+[node name="HSlider" type="HSlider" parent="Control/SettingsGrouo/VBoxContainer/HBoxContainer/sliders" unique_id=1799493423]
+layout_mode = 2
+size_flags_vertical = 1
+
+[node name="HSlider2" type="HSlider" parent="Control/SettingsGrouo/VBoxContainer/HBoxContainer/sliders" unique_id=1325281016]
+layout_mode = 2
+size_flags_vertical = 1
+
+[node name="HSlider3" type="HSlider" parent="Control/SettingsGrouo/VBoxContainer/HBoxContainer/sliders" unique_id=2003829587]
+layout_mode = 2
+size_flags_vertical = 1
+
+[node name="Fullscreen" type="CheckButton" parent="Control/SettingsGrouo/VBoxContainer" unique_id=746687342]
+layout_mode = 2
+text = "Fullscreen "
+
+[node name="VSync" type="CheckButton" parent="Control/SettingsGrouo/VBoxContainer" unique_id=1703783794]
+layout_mode = 2
+text = "Vsync "
+
+[node name="Button" type="Button" parent="Control/SettingsGrouo" unique_id=31147193]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Back"
+
+[node name="ConfirmGroup" type="Control" parent="Control" unique_id=1086707124]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.9992375, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/ConfirmGroup" unique_id=637775807]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Control/ConfirmGroup/VBoxContainer" unique_id=660091356]
+layout_mode = 2
+text = "Are you sure?"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control/ConfirmGroup/VBoxContainer" unique_id=911712886]
+layout_mode = 2
+alignment = 1
+
+[node name="Button" type="Button" parent="Control/ConfirmGroup/VBoxContainer/HBoxContainer" unique_id=156989682]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Yes"
+
+[node name="Button2" type="Button" parent="Control/ConfirmGroup/VBoxContainer/HBoxContainer" unique_id=1785525693]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "No"

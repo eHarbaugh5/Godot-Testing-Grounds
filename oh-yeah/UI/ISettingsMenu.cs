@@ -3,6 +3,7 @@ using System;
 
 public interface ISettingsMenu
 {
+	public Control SettingsGroup { get; set; }
 	public HSlider MasterVolume{ get; set; }
 	public HSlider MusicVolume{ get; set; }
 	public HSlider SFXVolume { get; set; }
